@@ -1,1 +1,1 @@
-Welcome to the asus-rebadger wiki!
+[Troubleshooting](Troubleshooting) wiki page
