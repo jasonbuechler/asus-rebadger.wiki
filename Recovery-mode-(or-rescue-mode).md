@@ -2,7 +2,7 @@
 
 Like the name implies, it's a totally different mode of operation for the router. When in recovery mode, very little is running on the router. Of particular note, the DHCP service is not running, so your computer will not receive an IP address automatically (aka: via DHCP). 
 
-What is running, is a webserver and a TFTP server. Probably. The webserver presents only one webpage: a "miniCFE" page with a short form for choosing and submitting a firmware file. The TFTP server on recent models/tmo firmware only runs for a short time immediately after booting up in recovery mode. 
+What is running, is a webserver and a TFTP server. Probably. The webserver presents only one webpage: a "miniCFE" page with a short form for choosing and submitting a firmware file. The TFTP server on recent models/tmo firmware only runs for a short time immediately after booting up in recovery mode. (**It may not even run at all when using tmo's most recent firmware**... If you think this might apply to you, see both [The general troubleshooting page](Troubleshooting) and  [the TFTP-specific troubleshooting page](TFTP-Troubleshooting))
 
 
 # Putting the router in recovery mode
