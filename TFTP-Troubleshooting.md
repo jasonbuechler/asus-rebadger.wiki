@@ -1,3 +1,5 @@
+_Note: For other TFTP troubleshooting not specifically related to recent tmo-protection developments, see also [the general Troubleshooting wiki page](Troubleshooting)._
+
 # The TFTP server may literally not exist in the most recent tmo firmwares
 
 Quoting/paraphrasing from another source:
